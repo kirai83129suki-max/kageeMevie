@@ -1,2 +1,2 @@
-# kageeMevie
+# kageeMovie
 このツールはYoutubeの動画をモノクロの影絵のようなものにするジョークツールです
